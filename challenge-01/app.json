@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Challenge 01 MoodTrail",
+    "slug": "challenge-01-moodtrail",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

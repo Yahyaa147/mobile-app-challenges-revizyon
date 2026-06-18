@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Challenge 02 LocalDev Board",
+    "slug": "challenge-02-localdev-board",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
